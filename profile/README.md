@@ -13,6 +13,7 @@ EU Identity and Privacy Infrastructure
 | [zk-age-verifier](https://github.com/pipe23-org/zk-age-verifier) | <picture><img src="https://img.shields.io/badge/-UNSTABLE-orange" alt="UNSTABLE"></picture> | Verifier service for EU age-verification proofs (Longfellow ZK over mdoc, W3C Digital Credentials API) |
 | [synapse-age-gate](https://github.com/pipe23-org/synapse-age-gate) | <picture><img src="https://img.shields.io/badge/-UNSTABLE-orange" alt="UNSTABLE"></picture> | Synapse module that admits an account to an age-gated room after an age proof checked by zk-age-verifier |
 | [av-trusted-lists](https://github.com/pipe23-org/av-trusted-lists) | <picture><img src="https://img.shields.io/badge/-UNSTABLE-orange" alt="UNSTABLE"></picture> | Archive of the EU age-verification trusted lists and a page of providers by country |
+| [eudi-trusted-lists](https://github.com/pipe23-org/eudi-trusted-lists) | <picture><img src="https://img.shields.io/badge/-UNSTABLE-orange" alt="UNSTABLE"></picture> | A map of the EUDI Wallet lists of trusted entities by country, and an archive of the lists since their first publication in December 2026 |
 | [EUDI-Matrix-PoC](https://github.com/pipe23-org/EUDI-Matrix-PoC) | <picture><img src="https://img.shields.io/badge/-PoC-blue" alt="PoC"></picture> | EUDI Wallet → Matrix account provisioning proof of concept |
 | [python-template](https://github.com/pipe23-org/python-template) | <picture><img src="https://img.shields.io/badge/-STABLE-brightgreen" alt="STABLE"></picture> | Copier template for pipe23 Python projects |
 
